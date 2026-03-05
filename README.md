@@ -9,6 +9,38 @@
 - **AI Provider:** Google Gemini API (using `gemini-2.5-flash` for structured JSON outputs).
 - **Validation:** Zod Schema Validation
 
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+- NPM
+- Gemini API Key (stored in `.env`)
+
+### Installation
+
+```bash
+npm install
+npx prisma generate
+npx prisma db push
+```
+
+### Running the Project
+
+- **Development Mode:**
+  ```bash
+  npm run dev
+  ```
+- **Production Build (Build & Start):**
+  ```bash
+  npm run build # transpile typeScript
+  npm run start # run from dist folder
+  ```
+- **Database Management:**
+  ```bash
+  npx prisma studio # open the prisma db ui
+  ```
+
 ## Implemented Modules
 
 1.  **Module 1: AI Auto-Category & Tag Generator**
